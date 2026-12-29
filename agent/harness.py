@@ -5,6 +5,9 @@
 import json
 import os
 
+from dotenv import load_dotenv
+load_dotenv()  # lee GEMINI_API_KEY del archivo .env
+
 from google import genai
 from google.genai import types
 

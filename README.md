@@ -29,7 +29,7 @@ agente-research/
 ## Setup
 
 ```
-pip install requests google-genai
+pip install -r requirements.txt
 python -m evals.test_fake_ids
 python -m agent.harness
 ```
